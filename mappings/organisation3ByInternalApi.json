@@ -13,6 +13,6 @@
     "headers": {
       "Content-Type": "application/json"
     },
-    "body": "{\"name\":\"Civil-Organisation3\",\"organisationIdentifier\":\"H2156A0\",\"contactInformation\":[{\"addressLine1\":\"29,SEATONDRIVE\",\"addressLine2\":null,\"addressLine3\":null,\"townCity\":\"NORTHAMPTON\",\"county\":null,\"country\":null,\"postCode\":\"NN39SS\",\"dxAddress\":[]}],\"status\":\"ACTIVE\",\"sraRegulated\":false,\"superUser\":{\"firstName\":\"Civil\",\"lastName\":\"Organisation3\",\"email\":\"hmcts.civil+organisation.3.superuser@gmail.com\"},\"paymentAccount\":[\"PBA0078094\",\"PBA0077597\"]}"
+    "body": "{\"name\":\"Civil - Organisation 3\",\"organisationIdentifier\":\"H2156A0\",\"contactInformation\":[{\"addressLine1\":\"12 Park Row\",\"addressLine2\":null,\"addressLine3\":null,\"townCity\":\"Leeds\",\"county\":null,\"country\":null,\"postCode\":\"LS1 5HD\",\"dxAddress\":[]}],\"status\":\"ACTIVE\",\"sraRegulated\":false,\"superUser\":{\"firstName\":\"Civil\",\"lastName\":\"Organisation3\",\"email\":\"hmcts.civil+organisation.3.superuser@gmail.com\"},\"paymentAccount\":[\"PBA0078094\",\"PBA0077597\"]}"
   }
 }
